@@ -1,3 +1,3 @@
 # ECE-Skill
 ANALOG &amp; DIGITAL ELECTRONICS
-https://me-l.co/cmt1ewoa
+https://tourmaline-centaur-8c0865.netlify.app/
